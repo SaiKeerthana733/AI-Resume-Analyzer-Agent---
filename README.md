@@ -18,10 +18,9 @@ It provides recruiter-ready insights such as ATS score, strengths/weaknesses, an
 - spaCy (NLP)
 - Matplotlib (visualizations)
 
-
 ## 📸 Demo
 Watch the demo recording:  
-[Demo Video]([https://drive.google.com/file/d/your-video-id/view](https://drive.google.com/file/d/1UcHlKu0AqUFckMMpvp2THXtRCN7UpIP_/view?usp=drivesdk))
+[Demo Video](https://drive.google.com/file/d/1UcHlKu0AqUFckMMpvp2THXtRCN7UpIP_/view?usp=drivesdk)
 
 ## ⚡ How to Run
 ```bash
